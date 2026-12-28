@@ -1,0 +1,228 @@
+[
+  {
+    "id": "gpt-4o",
+    "provider": "openai",
+    "family": "gpt-4",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
+    "pricing": {
+      "inputPer1M": 2.5,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 1.25
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "gpt-4.1",
+    "provider": "openai",
+    "family": "gpt-4.1",
+    "contextWindow": 1047576,
+    "maxOutputTokens": 32768,
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 8,
+      "cachedInputPer1M": 0.5
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "o3",
+    "provider": "openai",
+    "family": "o-series",
+    "contextWindow": 200000,
+    "maxOutputTokens": 100000,
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 8,
+      "cachedInputPer1M": 0.5
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "claude-sonnet-4",
+    "provider": "anthropic",
+    "family": "claude-4",
+    "contextWindow": 200000,
+    "maxOutputTokens": 64000,
+    "pricing": {
+      "inputPer1M": 3,
+      "outputPer1M": 15,
+      "cachedInputPer1M": 0.3
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "claude-3-7-sonnet",
+    "provider": "anthropic",
+    "family": "claude-3.7",
+    "contextWindow": 200000,
+    "maxOutputTokens": 64000,
+    "pricing": {
+      "inputPer1M": 3,
+      "outputPer1M": 15,
+      "cachedInputPer1M": 0.3
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "claude-3-5-haiku",
+    "provider": "anthropic",
+    "family": "claude-3.5",
+    "contextWindow": 200000,
+    "maxOutputTokens": 8192,
+    "pricing": {
+      "inputPer1M": 0.8,
+      "outputPer1M": 4,
+      "cachedInputPer1M": 0.08
+    },
+    "capabilities": {
+      "vision": false,
+      "tools": true,
+      "caching": true,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "gemini-2.5-pro",
+    "provider": "google",
+    "family": "gemini-2.5",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "pricing": {
+      "inputPer1M": 1.25,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.31
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "gemini-2.5-flash",
+    "provider": "google",
+    "family": "gemini-2.5",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "pricing": {
+      "inputPer1M": 0.3,
+      "outputPer1M": 2.5,
+      "cachedInputPer1M": 0.075
+    },
+    "capabilities": {
+      "vision": true,
+      "tools": true,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "deepseek-r1",
+    "provider": "deepseek",
+    "family": "deepseek-r",
+    "contextWindow": 128000,
+    "maxOutputTokens": 8192,
+    "pricing": {
+      "inputPer1M": 0.55,
+      "outputPer1M": 2.19,
+      "cachedInputPer1M": 0.14
+    },
+    "capabilities": {
+      "vision": false,
+      "tools": false,
+      "caching": true,
+      "reasoning": true,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "deepseek-v3",
+    "provider": "deepseek",
+    "family": "deepseek-v",
+    "contextWindow": 128000,
+    "maxOutputTokens": 8192,
+    "pricing": {
+      "inputPer1M": 0.27,
+      "outputPer1M": 1.1,
+      "cachedInputPer1M": 0.07
+    },
+    "capabilities": {
+      "vision": false,
+      "tools": true,
+      "caching": true,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "llama-3.3-70b-instruct",
+    "provider": "meta",
+    "family": "llama-3.3",
+    "contextWindow": 128000,
+    "maxOutputTokens": 8192,
+    "pricing": {
+      "inputPer1M": 0.59,
+      "outputPer1M": 0.79
+    },
+    "capabilities": {
+      "vision": false,
+      "tools": true,
+      "caching": false,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  },
+  {
+    "id": "mistral-large-2",
+    "provider": "mistral",
+    "family": "mistral-large",
+    "contextWindow": 128000,
+    "maxOutputTokens": 8192,
+    "pricing": {
+      "inputPer1M": 2,
+      "outputPer1M": 6
+    },
+    "capabilities": {
+      "vision": false,
+      "tools": true,
+      "caching": false,
+      "reasoning": false,
+      "jsonMode": true
+    }
+  }
+]
