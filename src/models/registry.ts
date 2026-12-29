@@ -45,6 +45,19 @@ export function listModels(filter?: ModelFilter): ModelSpec[] {
   });
 }
 
+/** Rank matching models by USD per million combined tokens, assuming no cache hits. */
+export function cheapestFor(filter?: ModelFilter, inputShare = 0.5) {
+  if (!Number.isFinite(inputShare) || inputShare < 0 || inputShare > 1) {
+    throw new RangeError('inputShare must be between 0 and 1');
+  }
+  return listModels(filter)
+    .map((model) => ({
+      model,
+      usdPer1M: inputShare * model.pricing.inputPer1M + (1 - inputShare) * model.pricing.outputPer1M,
+    }))
+    .sort((a, b) => a.usdPer1M - b.usdPer1M);
+}
+
 export function getModel(id: string): ModelSpec | undefined {
   return BY_ID.get(id);
 }

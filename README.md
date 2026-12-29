@@ -27,6 +27,18 @@ const reasoningModels = listModels({ reasoning: true });
 const cost = estimateCostUsd('claude-sonnet-4', { inputTokens: 12000, outputTokens: 1500, cachedInputTokens: 8000 });
 ```
 
+## Compare models for a workload
+
+`cheapestFor` accepts the same filters as `listModels`. It ranks matching models by USD per million total tokens, assuming no cache hits. The optional second argument is the input share (0 to 1), defaulting to equal input and output. Ties keep catalog order. If no models match, the result is an empty array.
+
+```ts
+import { cheapestFor } from 'open-llm-registry';
+
+// 750,000 input tokens and 250,000 output tokens across requests
+const [best] = cheapestFor({ vision: true, tools: true }, 0.75);
+if (best) console.log(best.model.id, best.usdPer1M);
+```
+
 ## Contributing
 
 Add a new model in 2 minutes — see [CONTRIBUTING.md](CONTRIBUTING.md).
